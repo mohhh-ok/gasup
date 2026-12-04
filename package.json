@@ -11,7 +11,8 @@
     "dev": "tsc --watch",
     "type-check": "tsc --noEmit",
     "release": "release-it",
-    "prepublishOnly": "tsc"
+    "prepublishOnly": "tsc",
+    "prepare": "if git rev-parse --git-dir >/dev/null 2>&1 && [ -e node_modules/.bin/lefthook ]; then lefthook install; fi"
   },
   "bin": {
     "gasup": "./dist/bin/gasup.js"
@@ -36,6 +37,7 @@
     "esbuild-gas-plugin": "^0.10.0"
   },
   "devDependencies": {
+    "@evilmartians/lefthook": "^2.2.4",
     "@types/node": "^26.6.3",
     "release-it": "^21.1.3",
     "typescript": "^7.0.2"

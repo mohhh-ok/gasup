@@ -238,6 +238,18 @@ export default config;
 - Google Apps Script project set up with clasp
 - TypeScript or JavaScript source files
 
+## Development
+
+```bash
+brew install gitleaks   # or see https://github.com/gitleaks/gitleaks#installing
+pnpm install            # also installs the lefthook git hooks
+```
+
+Secrets are checked with [gitleaks](https://github.com/gitleaks/gitleaks) in two places:
+
+- Before each commit, a lefthook `pre-commit` hook scans the staged changes. The commit is stopped if gitleaks finds a secret or is not installed.
+- On every push and pull request, the `gitleaks` GitHub Actions workflow scans the history.
+
 ## License
 
 MIT

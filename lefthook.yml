@@ -1,0 +1,9 @@
+pre-commit:
+  commands:
+    gitleaks:
+      run: |
+        if ! command -v gitleaks >/dev/null 2>&1; then
+          echo "gitleaks was not found, so the commit was stopped. Install it: brew install gitleaks (https://github.com/gitleaks/gitleaks#installing)"
+          exit 1
+        fi
+        gitleaks git --staged --redact --no-banner --exit-code 1

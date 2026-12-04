@@ -2,6 +2,10 @@ packages:
   - '.'
   - '!sample'
 
+# Its postinstall only runs `lefthook install`, which scripts.prepare already does
+ignoredBuiltDependencies:
+  - '@evilmartians/lefthook'
+
 overrides:
   tsx>esbuild: 0.25.5
   esbuild-gas-plugin>esbuild: 0.25.5

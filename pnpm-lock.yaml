@@ -24,6 +24,9 @@ importers:
         specifier: ^0.10.0
         version: 0.10.0
     devDependencies:
+      '@evilmartians/lefthook':
+        specifier: ^2.2.4
+        version: 2.2.4
       '@types/node':
         specifier: ^26.6.3
         version: 26.6.3
@@ -347,6 +350,12 @@ packages:
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
+
+  '@evilmartians/lefthook@2.2.4':
+    resolution: {integrity: sha512-N8mxT97rzuKySGga2fkIHbs9DYUzbLrPNzgUUX8mSu+s4/5OS0Ow7B3TxQjJ0WHXpm8wpJize0Ib2QuLA4/A4w==}
+    cpu: [x64, arm64, ia32]
+    os: [darwin, linux, win32, android]
+    hasBin: true
 
   '@inquirer/ansi@2.1.1':
     resolution: {integrity: sha512-WwCc5T9554vU/M3W6mztOJvZK/5RgMwQsGlSZSZpKA/H2IfsTWIPdn1WiS8+HHjhe3H0IsmQCXUlDbvGM6vvuA==}
@@ -1334,6 +1343,8 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.2':
     optional: true
+
+  '@evilmartians/lefthook@2.2.4': {}
 
   '@inquirer/ansi@2.1.1': {}
 
