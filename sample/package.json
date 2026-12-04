@@ -10,11 +10,5 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11"
-  },
-  "pnpm": {
-    "overrides": {
-      "tsx>esbuild": "0.25.5",
-      "esbuild-gas-plugin>esbuild": "0.25.5"
-    }
   }
 }

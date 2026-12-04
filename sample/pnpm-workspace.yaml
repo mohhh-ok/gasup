@@ -1,2 +1,6 @@
 onlyBuiltDependencies:
   - esbuild
+
+overrides:
+  tsx>esbuild: 0.25.5
+  esbuild-gas-plugin>esbuild: 0.25.5
